@@ -73,4 +73,4 @@ chmod +x journal_entry.sh
 
 ## Demo Video
 
-Demo video link: 
+Demo video link: [Watch my Journal Entry project walkthrough](https://drive.google.com/file/d/1YkfyrZZ-KOBy09e9J44r9kzgUJDI8Zdk/view?usp=sharing)
